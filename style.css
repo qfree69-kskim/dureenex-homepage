@@ -9,13 +9,13 @@ img{max-width:100%;height:auto;display:block}
 h1,h2,h3{font-family:"Space Grotesk","Pretendard Variable",Pretendard,sans-serif;line-height:1.15;margin:0}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 
-header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:10;background:#fff;color:#0b0f1c;border-bottom:1px solid #d5dcf2}
 header .wrap{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font:700 20px "Space Grotesk",sans-serif;margin-right:auto}
-.brand img{width:30px}
+.brand img{width:30px}.brand .word{width:117px}
 nav{display:flex;flex-wrap:wrap;gap:4px}
-nav a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:6px;font-size:15px}
-nav a:hover,nav a:focus-visible{background:var(--pale);outline:none}
+nav a{color:#0b0f1c;text-decoration:none;padding:10px 12px;border-radius:6px;font-size:15px}
+nav a:hover,nav a:focus-visible{background:#eef2ff;outline:none}
 
 .hero{background:var(--blue);color:#fff;position:relative;overflow:hidden}
 .hero .wrap{padding-top:96px;padding-bottom:96px;position:relative;z-index:1}
