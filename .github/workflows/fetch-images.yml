@@ -1,0 +1,41 @@
+name: Fetch images from Wix
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/fetch-images.yml"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download images
+        run: |
+          mkdir -p images
+          base=https://static.wixstatic.com/media
+          get() { curl -fsSL --retry 3 -o "images/$1" "$base/$2/v1/fit/w_$3,h_$3,q_85/$1"; }
+          get logo.webp     a229b0_1509ff73f04147109c8a3320a1f704b1~mv2.png 192
+          get wordmark.webp a229b0_529239aa64c946bca9915ff638bc06a5~mv2.png 480
+          get history.webp  a229b0_4c1bab0db08749d790d6a510947fb98d~mv2.png 1200
+          get r1.webp  a229b0_411814e1935e413cb5fc8ba3e362122a~mv2.png 1600
+          get r2.webp  a229b0_9959af26d8ce45ed8611f816d43302c7~mv2.png 1000
+          get r3.webp  a229b0_70f4973f092d4cac95e4bc79f8d53adc~mv2.png 800
+          get r4.webp  a229b0_5594b2ebc18c4aac9a102a99ca1e94c5~mv2.jpg 1000
+          get r5.webp  a229b0_dac296c3c2304f7db62ad804f69d5e75~mv2.png 800
+          get r6.webp  a229b0_7b5baac256174cd1b0c1e96ba55be0b7~mv2.png 800
+          get r7.webp  a229b0_b2e38afbe0ca4c079c5a57e508a75dd0~mv2.png 800
+          get r8.webp  a229b0_452b4f4b68dc4087835f215e97a6e54e~mv2.png 800
+          get r9.webp  a229b0_bb0875f0ff324bdca100e963f4356929~mv2.jpg 800
+          get r10.webp a229b0_992b00d497304f41b22eccfbfbb42376~mv2.png 800
+          get r11.webp a229b0_0621256ce11c4f9db01ee91efab39a4f~mv2.png 800
+          get r12.webp a229b0_515c21765cea4a8d885d77f5cbc1723d~mv2.png 800
+          get r13.webp a229b0_90c35394bf5f44a3b8f40157bcbd29c3~mv2.png 1000
+          ls -la images
+      - name: Commit images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images
+          git diff --cached --quiet || git commit -m "Add images copied from the Wix site"
+          git push
