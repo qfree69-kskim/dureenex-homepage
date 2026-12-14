@@ -19,6 +19,22 @@ a{color:#273747}a:hover{color:#121C28}
 .t thead th{background:#F4F5F7}
 .t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
 </style>
+<style>
+.rd-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.rd-card{font:inherit;text-align:left;color:#FFFFFF;background:transparent;border:1px solid #33404F;border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:12px}
+button.rd-card{cursor:pointer;border-color:#C41E25;background:rgba(196,30,37,.08);transition:background .15s}
+button.rd-card:hover,button.rd-card:focus-visible{background:rgba(196,30,37,.2);outline:none}
+.rd-badge{align-self:flex-start;font-size:13px;font-weight:600;color:#121C28;background:#E8ECF1;border-radius:4px;padding:3px 10px}
+.rd-h{margin:0;font-size:19px;font-weight:700;display:block}
+.rd-p{margin:0;font-size:15px;line-height:1.7;color:#B7C0CB;display:block}
+.rd-more{margin-top:auto;font-size:14px;font-weight:600;color:#F0646A}
+#projDialog{font-family:'IBM Plex Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;max-height:92vh;overflow:auto;border:0;padding:0;max-width:min(1200px,94vw);width:94vw;background:#FFFFFF;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+#projDialog::backdrop{background:rgba(10,14,20,.75)}
+#projDialog .pd-head{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #E3E7EC}
+#projDialog .pd-head h3{margin:0;font-size:17px;color:#1A222C}
+#projDialog .pd-close{font:inherit;font-size:22px;line-height:1;border:0;background:transparent;cursor:pointer;color:#4A525C;padding:4px 10px}
+#projDialog img{display:block;width:100%;height:auto}
+</style>
 </head>
 <body>
 <div style="font-family: 'IBM Plex Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; color: #161B22; background: #FFFFFF; word-break: keep-all; line-height: 1.6">
@@ -195,26 +211,41 @@ a{color:#273747}a:hover{color:#121C28}
 <p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.1em; color: #F0646A">04 · NEW R&amp;D</p>
 <h2 style="margin: 0; font-size: clamp(26px, 3vw, 36px); line-height: 1.3; font-weight: 700">신규 연구개발 과제</h2>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
-<article style="border: 1px solid #33404F; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<span style="align-self: flex-start; font-size: 13px; font-weight: 600; color: #121C28; background: #E8ECF1; border-radius: 4px; padding: 3px 10px">시제품</span>
-<h3 style="margin: 0; font-size: 19px; font-weight: 700">3D ToF LiDAR</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #B7C0CB">SPAD 센서 기반 dToF 라이다의 처리 SW. 원시 데이터를 거리·포인트클라우드로 실시간 변환하고 A/B 이중화 업데이트를 지원합니다.</p>
+<div class="rd-grid">
+<button type="button" class="rd-card proj-detail" data-img="images/rnd/lidar.webp" data-title="3D ToF LiDAR">
+<span class="rd-badge">시제품</span>
+<span class="rd-h">3D ToF LiDAR</span>
+<span class="rd-p">SPAD 센서 기반 dToF 라이다의 처리 SW. 원시 데이터를 거리·포인트클라우드로 실시간 변환하고 A/B 이중화 업데이트를 지원합니다.</span>
+<span class="rd-more">상세 보기 ↗</span>
+</button>
+<button type="button" class="rd-card proj-detail" data-img="images/rnd/camera.webp" data-title="High-end Camera Module">
+<span class="rd-badge">방산 적용</span>
+<span class="rd-h">High-end Camera Module</span>
+<span class="rd-p">8MP(4K) Sony IMX415 센서와 Novatek SoC를 42×42mm 보드 하나에 통합한 IP 카메라 모듈. 방산 헬기에 적용되었고 국가정보원 보안인증을 받았습니다.</span>
+<span class="rd-more">상세 보기 ↗</span>
+</button>
+<button type="button" class="rd-card proj-detail" data-img="images/rnd/report.webp" data-title="성적서 자동 생성 SW">
+<span class="rd-badge">적용</span>
+<span class="rd-h">성적서 자동 생성 SW</span>
+<span class="rd-p">EMC·신뢰성 시험 장비의 출력 데이터를 모아 고객사 Word 양식 그대로 성적서를 만들고, 기준 대비 Pass/Fail을 자동 판정합니다.</span>
+<span class="rd-more">상세 보기 ↗</span>
+</button>
+</div>
+<div class="rd-grid">
+<article class="rd-card">
+<span class="rd-badge">과제 수행</span>
+<h3 class="rd-h">SDV 차측 유닛 제어</h3>
+<p class="rd-p">소프트웨어 정의 차량(SDV) 과제에서 플랫폼 MCU SW와 공조 ECU 기능을 구현합니다.</p>
 </article>
-<article style="border: 1px solid #33404F; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<span style="align-self: flex-start; font-size: 13px; font-weight: 600; color: #121C28; background: #E8ECF1; border-radius: 4px; padding: 3px 10px">과제 수행</span>
-<h3 style="margin: 0; font-size: 19px; font-weight: 700">SDV 차측 유닛 제어</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #B7C0CB">소프트웨어 정의 차량(SDV) 과제에서 플랫폼 MCU SW와 공조 ECU 기능을 구현합니다.</p>
+<article class="rd-card">
+<span class="rd-badge">과제 수행</span>
+<h3 class="rd-h">유선 하부충전 제어기</h3>
+<p class="rd-p">차량 하부 자동충전 로봇의 충전구 센싱, 3방향 모터 제어, 개폐 제어, 외부 통신을 담당합니다.</p>
 </article>
-<article style="border: 1px solid #33404F; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<span style="align-self: flex-start; font-size: 13px; font-weight: 600; color: #121C28; background: #E8ECF1; border-radius: 4px; padding: 3px 10px">과제 수행</span>
-<h3 style="margin: 0; font-size: 19px; font-weight: 700">유선 하부충전 제어기</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #B7C0CB">차량 하부 자동충전 로봇의 충전구 센싱, 3방향 모터 제어, 개폐 제어, 외부 통신을 담당합니다.</p>
-</article>
-<article style="border: 1px solid #33404F; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<span style="align-self: flex-start; font-size: 13px; font-weight: 600; color: #121C28; background: #E8ECF1; border-radius: 4px; padding: 3px 10px">시제품</span>
-<h3 style="margin: 0; font-size: 19px; font-weight: 700">High Power ESC</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #B7C0CB">GaN 전력소자 기반 12S/24S 모터 제어기. FOC 정밀 제어와 센서리스 구동으로 산업용 드론에 적용합니다.</p>
+<article class="rd-card">
+<span class="rd-badge">시제품</span>
+<h3 class="rd-h">High Power ESC</h3>
+<p class="rd-p">GaN 전력소자 기반 12S/24S 모터 제어기. FOC 정밀 제어와 센서리스 구동으로 산업용 드론에 적용합니다.</p>
 </article>
 </div>
 </div>
@@ -244,6 +275,16 @@ a{color:#273747}a:hover{color:#121C28}
 </footer>
 
 </div>
+<dialog id="projDialog" aria-labelledby="pdTitle">
+<div class="pd-head"><h3 id="pdTitle"></h3><button type="button" class="pd-close" aria-label="닫기">×</button></div>
+<img id="pdImg" alt="">
+</dialog>
+<script>
+(function(){var d=document.getElementById('projDialog'),img=document.getElementById('pdImg'),t=document.getElementById('pdTitle');
+document.querySelectorAll('.proj-detail').forEach(function(b){b.addEventListener('click',function(){img.src=b.dataset.img;img.alt=b.dataset.title+' 회사소개서 페이지';t.textContent=b.dataset.title;d.showModal();});});
+d.querySelector('.pd-close').addEventListener('click',function(){d.close();});
+d.addEventListener('click',function(e){if(e.target===d)d.close();});})();
+</script>
 <script src="contact.js"></script>
 </body>
 </html>
