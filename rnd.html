@@ -4,100 +4,245 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>연구개발 | 두리넥스 DureeNeX</title>
-<meta name="description" content="두리넥스 연구개발: 설계 검증 서비스, Vehicle OTA Solution, Automotive AVN / RSE, IoT·Telematics Solution, AI Solution.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="두리넥스 연구개발: AP, MCU, 차량 네트워크, 양산 검증 프로세스.">
 <link rel="icon" href="images/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;family=IBM+Plex+Sans+KR:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#273747}a:hover{color:#121C28}
+.navlinks{overflow-x:auto;scrollbar-width:none}
+.navlinks::-webkit-scrollbar{display:none}
+.navlinks a:hover{color:#FFFFFF}
+@media (max-width:760px){.navlinks{order:3;width:100%}.topcta{display:none}}
+.t{border-collapse:separate;border-spacing:0;overflow:clip;border:1px solid #E3E6EA;border-radius:12px}
+.t thead th{background:#F4F5F7}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+</style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <a class="brand" href="index.html"><img src="images/logo.webp" alt="" width="30" height="35"><img src="images/wordmark.webp" alt="DureeNeX 두리넥스" width="117" height="26" class="word"></a>
-    <nav>
-      <a href="index.html#about">회사소개</a>
-      <a href="index.html#business">사업분야</a>
-      <a href="index.html#rnd">연구개발</a>
-      <a href="index.html#careers">인재영입</a>
-      <a href="index.html#location">오시는 길</a>
-    </nav>
-  </div>
+<div style="font-family: 'IBM Plex Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; color: #161B22; background: #FFFFFF; word-break: keep-all; line-height: 1.6">
+
+<header style="position: sticky; top: 0; z-index: 10; background: #121C28; border-bottom: 1px solid #243244">
+<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
+<a href="index.html" style="display: flex; align-items: center; height: 44px"><img src="images/logo-white.webp" alt="DureeNeX 두리넥스 홈" style="height: 26px; width: auto; display: block"></a>
+<nav class="navlinks" aria-label="주요 메뉴" style="display: flex; gap: 4px; flex: 1 1 auto; justify-content: center">
+<a href="index.html" style="color: #C9D1DB; text-decoration: none; font-size: 15px; font-weight: 500; padding: 10px 14px; white-space: nowrap">회사소개</a>
+<a href="index.html" style="color: #C9D1DB; text-decoration: none; font-size: 15px; font-weight: 500; padding: 10px 14px; white-space: nowrap">사업분야</a>
+<a href="rnd.html" aria-current="page" style="color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 600; padding: 10px 14px; white-space: nowrap; box-shadow: inset 0 -2px 0 #E5262D">연구개발</a>
+<a href="index.html" style="color: #C9D1DB; text-decoration: none; font-size: 15px; font-weight: 500; padding: 10px 14px; white-space: nowrap">인재영입</a>
+<a href="index.html" style="color: #C9D1DB; text-decoration: none; font-size: 15px; font-weight: 500; padding: 10px 14px; white-space: nowrap">연혁</a>
+<a href="index.html" style="color: #C9D1DB; text-decoration: none; font-size: 15px; font-weight: 500; padding: 10px 14px; white-space: nowrap">오시는 길</a>
+</nav>
+<a class="topcta" href="mailto:kskim@dureenex.co.kr" style="display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border: 1px solid #4A5A6E; border-radius: 6px; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600; white-space: nowrap">문의하기</a>
+</div>
 </header>
 
-<main>
-  <div class="hero">
-    <div class="wrap">
-      <h1>연 구 개 발</h1>
-      <p>미래를 준비하는 연구개발 조직으로서 끊임없는 혁신과 차별화된 기술을 통해 새로운 가치 창출을 주도해 나가고 있습니다.</p>
-    </div>
-  </div>
+<section style="background: #121C28; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(56px, 7vw, 96px) 24px; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 14px; color: #A9B3BF"><a href="index.html" style="color: #A9B3BF; text-decoration: none">홈</a> / 연구개발</p>
+<p style="margin: 0; display: flex; align-items: center; gap: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #A9B3BF"><span style="display: inline-block; width: 28px; height: 2px; background: #E5262D"></span>R&amp;D CENTER · 기업부설연구소</p>
+<h1 style="margin: 0; font-size: clamp(32px, 4.6vw, 52px); line-height: 1.25; font-weight: 700; letter-spacing: -0.02em">전장 풀스택 기술을<br>직접 보유합니다</h1>
+<p style="margin: 0; font-size: clamp(16px, 1.6vw, 19px); line-height: 1.7; color: #C9D1DB; max-width: 680px">시스템 아키텍처와 HW 설계부터 AP·MICOM SW, OS·BSP, Application, 개발환경 구축과 양산 검증까지 자체 수행합니다.</p>
+</div>
+</section>
 
-  <div class="wrap">
-    <section style="padding-bottom:0">
-      <p class="kicker">추 진 분 야</p>
-      <img src="images/r1.webp" alt="추진 분야" width="1168" height="560" style="margin:0 auto">
-    </section>
+<section style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.1em; color: #C41E25">01 · CORE TECHNOLOGY</p>
+<h2 style="margin: 0; font-size: clamp(26px, 3vw, 36px); line-height: 1.3; font-weight: 700">핵심 기술 역량</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
+<div style="border: 1px solid #E3E6EA; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B7480">AP · Application Processor</p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 700">HW 회로 설계 · BSP · Application</h3>
+<ul style="margin: 0; padding: 0 0 0 18px; font-size: 15px; line-height: 1.9; color: #4A525C">
+<li>Connectivity · Media · Navigation</li>
+<li>OTA 차분·압축·패키징, 암복호화</li>
+<li>Cyber Security</li>
+</ul>
+</div>
+<div style="border: 1px solid #E3E6EA; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B7480">MCU · Micro Control Unit</p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 700">HW 회로 설계 · Firmware</h3>
+<ul style="margin: 0; padding: 0 0 0 18px; font-size: 15px; line-height: 1.9; color: #4A525C">
+<li>모터 제어 · 배터리 관리</li>
+<li>AUTOSAR (Radio) · Diagnostics</li>
+<li>OTA · Cyber Security</li>
+</ul>
+</div>
+<div style="border: 1px solid #E3E6EA; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B7480">NET · 차량 네트워크</p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 700">유선 · 무선 통신</h3>
+<ul style="margin: 0; padding: 0 0 0 18px; font-size: 15px; line-height: 1.9; color: #4A525C">
+<li>유선 Ethernet · CAN (dbc) · LIN</li>
+<li>무선 Wi-Fi · Bluetooth · LTE</li>
+<li>Ethernet NM · Diagnostics 구현</li>
+</ul>
+</div>
+<div style="border: 1px solid #E3E6EA; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B7480">PROCESS · 개발환경 · 양산</p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 700">OS · 개발환경 · 양산 대응</h3>
+<ul style="margin: 0; padding: 0 0 0 18px; font-size: 15px; line-height: 1.9; color: #4A525C">
+<li>Linux · QNX · FreeRTOS, Bootloader</li>
+<li>Yocto · Git 서버 · 빌드서버 구축</li>
+<li>남양연구소 대응 · ASPICE 기반 검증</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-    <div class="rnd-item" id="verify">
-      <div>
-        <h2>설계 검증 서비스</h2>
-        <p><b>동적 Tool 활용 단계 / 범위</b></p>
-        <ul>
-          <li>전장 검증 전문팀 구축하여 SW / HW 신뢰성 시험.</li>
-          <li>SW Tool 활용을 통한 취약점 보완 ※ Coverity, Code-sonar</li>
-          <li>SW 신뢰성 동적 시험 : Target 기반 통합 Coverage 측정 및 Profiling<br>Coverage 향상, 재현 빈도 낮으나 치명적인 문제 원인 파악 (장시간 Trace) ※ DT-10<br>네트워크에 대한 시스템 보안 취약점 탐지 TOOL 습득</li>
-        </ul>
-      </div>
-      <div class="pics"><img src="images/r2.webp" alt="" width="374" height="136"><img src="images/r3.webp" alt="" width="105" height="195"></div>
-    </div>
+<section style="background: #F4F5F7">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.1em; color: #C41E25">02 · CASE STUDY</p>
+<h2 style="margin: 0; font-size: clamp(26px, 3vw, 36px); line-height: 1.3; font-weight: 700">공조 디스플레이 양산 개발</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.8; color: #4A525C">AVN 양산 기술을 활용해 AP 기반 공조 디스플레이를 개발, 국내·해외 4개 차종 6개 모델에 양산 적용했습니다.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 3 1 560px; min-width: 0; overflow-x: auto">
+<table class="t" style="width: 100%; background: #FFFFFF; font-size: 15px">
+<thead>
+<tr>
+<th scope="col" style="width: 24%; text-align: left; padding: 14px 20px; font-size: 14px; font-weight: 600; color: #4A525C; border-bottom: 1px solid #E3E6EA">SW 개발 항목</th>
+<th scope="col" style="width: 76%; text-align: left; padding: 14px 20px; font-size: 14px; font-weight: 600; color: #4A525C; border-bottom: 1px solid #E3E6EA">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; padding: 14px 20px; font-weight: 600; border-bottom: 1px solid #E3E6EA">OS 포팅</th><td style="padding: 14px 20px; color: #4A525C; border-bottom: 1px solid #E3E6EA">커널·드라이버 포팅 및 안정화, Fast boot, 부트로더 수정</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 14px 20px; font-weight: 600; border-bottom: 1px solid #E3E6EA">MCU</th><td style="padding: 14px 20px; color: #4A525C; border-bottom: 1px solid #E3E6EA">차량 신호 인터페이스, CAN 인터페이스</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 14px 20px; font-weight: 600; border-bottom: 1px solid #E3E6EA">HMI</th><td style="padding: 14px 20px; color: #4A525C; border-bottom: 1px solid #E3E6EA">UX/UI 시나리오 기준 개발 (Qt QML)</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 14px 20px; font-weight: 600; border-bottom: 1px solid #E3E6EA">HKMC OTA</th><td style="padding: 14px 20px; color: #4A525C; border-bottom: 1px solid #E3E6EA">Ethernet NM · Ethernet Diagnostics 분석 및 구현</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 14px 20px; font-weight: 600; border-bottom: 1px solid #E3E6EA">차분</th><td style="padding: 14px 20px; color: #4A525C; border-bottom: 1px solid #E3E6EA">차분 분석·구현, Firmware 패키징 설계 및 구현</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 14px 20px; font-weight: 600; border-bottom: 1px solid #E3E6EA">이중화</th><td style="padding: 14px 20px; color: #4A525C; border-bottom: 1px solid #E3E6EA">이중화 분석·구현, 파티션 구조 설계</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 14px 20px; font-weight: 600; border-bottom: 1px solid #E3E6EA">OTA</th><td style="padding: 14px 20px; color: #4A525C; border-bottom: 1px solid #E3E6EA">OTA 시나리오 분석 및 커스터마이징 구현</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 14px 20px; font-weight: 600; border-bottom: 1px solid #E3E6EA">보안</th><td style="padding: 14px 20px; color: #4A525C; border-bottom: 1px solid #E3E6EA">보안 리프로그래밍: AES 암복호화, 무결성, HSM Secure Boot</td></tr>
+</tbody>
+</table>
+</div>
+<div style="flex: 2 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #E3E6EA; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 20px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 700">OTA 빌드 · 업데이트 흐름</h3>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<li style="display: flex; align-items: center; gap: 14px"><span style="flex: none; width: 32px; height: 32px; border-radius: 50%; background: #121C28; color: #FFFFFF; font-family: 'IBM Plex Mono', monospace; font-size: 13px; display: flex; align-items: center; justify-content: center">1</span><span style="font-size: 15px">차분 · 압축 · SW 모듈 패키징</span></li>
+<li style="display: flex; align-items: center; gap: 14px"><span style="flex: none; width: 32px; height: 32px; border-radius: 50%; background: #121C28; color: #FFFFFF; font-family: 'IBM Plex Mono', monospace; font-size: 13px; display: flex; align-items: center; justify-content: center">2</span><span style="font-size: 15px">업로드용 암호화 · Signing</span></li>
+<li style="display: flex; align-items: center; gap: 14px"><span style="flex: none; width: 32px; height: 32px; border-radius: 50%; background: #121C28; color: #FFFFFF; font-family: 'IBM Plex Mono', monospace; font-size: 13px; display: flex; align-items: center; justify-content: center">3</span><span style="font-size: 15px">서버 업로드</span></li>
+<li style="display: flex; align-items: center; gap: 14px"><span style="flex: none; width: 32px; height: 32px; border-radius: 50%; background: #121C28; color: #FFFFFF; font-family: 'IBM Plex Mono', monospace; font-size: 13px; display: flex; align-items: center; justify-content: center">4</span><span style="font-size: 15px">패키지 다운로드 · 언패키징 · 복호화</span></li>
+<li style="display: flex; align-items: center; gap: 14px"><span style="flex: none; width: 32px; height: 32px; border-radius: 50%; background: #121C28; color: #FFFFFF; font-family: 'IBM Plex Mono', monospace; font-size: 13px; display: flex; align-items: center; justify-content: center">5</span><span style="font-size: 15px">A/B 파티션 리프로그램</span></li>
+<li style="display: flex; align-items: center; gap: 14px"><span style="flex: none; width: 32px; height: 32px; border-radius: 50%; background: #E5262D; color: #FFFFFF; font-family: 'IBM Plex Mono', monospace; font-size: 13px; display: flex; align-items: center; justify-content: center">6</span><span style="font-size: 15px">시큐어부트 검증 · 실패 시 롤백</span></li>
+</ol>
+</div>
+</div>
+</div>
+</section>
 
-    <div class="rnd-item" id="ota">
-      <div>
-        <h2>Vehicle OTA Solution</h2>
-        <p>고도의 보안과 신뢰성 확보가 요구되는 자동차 Software는 자율주행, 전기차 시장에서는 필수 요소가 되었습니다.</p>
-        <p>자동차 ECU의 Software는 OTA(Over The Air) Upgrade를 통해 관리되며 '차분화, 암호화, 이중화'등 집약된 기술로 무선 통신망을 통해 데이타를 수신하고, 차량의 CCU를 통해 Software를 업그레이드를 하는 기술입니다.</p>
-      </div>
-      <div class="pics"><img src="images/r4.webp" alt="" width="422" height="180"></div>
-    </div>
+<section style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.1em; color: #C41E25">03 · VERIFICATION</p>
+<h2 style="margin: 0; font-size: clamp(26px, 3vw, 36px); line-height: 1.3; font-weight: 700">양산 검증</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.8; color: #4A525C">6단계 테스트 프로세스와 ES 성적서 개발, 코드 정적 분석으로 고객사 양산 품질을 함께 책임집니다.</p>
+</div>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px">
+<li style="border-top: 2px solid #121C28; padding-top: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B7480">01</span><span style="font-size: 16px; font-weight: 600">요구사항 분석</span><span style="font-size: 14px; color: #5B6470">수집 · 문서화 · 우선순위</span></li>
+<li style="border-top: 2px solid #121C28; padding-top: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B7480">02</span><span style="font-size: 16px; font-weight: 600">계획 · 설계</span><span style="font-size: 14px; color: #5B6470">범위 · 일정 · 테스트케이스</span></li>
+<li style="border-top: 2px solid #121C28; padding-top: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B7480">03</span><span style="font-size: 16px; font-weight: 600">테스트 수행</span><span style="font-size: 14px; color: #5B6470">기능 · 성능 · 보안 · 호환성</span></li>
+<li style="border-top: 2px solid #121C28; padding-top: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B7480">04</span><span style="font-size: 16px; font-weight: 600">결함 보고 · 추적</span><span style="font-size: 14px; color: #5B6470">Jira · Redmine</span></li>
+<li style="border-top: 2px solid #121C28; padding-top: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B7480">05</span><span style="font-size: 16px; font-weight: 600">테스트 종료</span><span style="font-size: 14px; color: #5B6470">완료 기준 확인 · 결과 보고</span></li>
+<li style="border-top: 2px solid #121C28; padding-top: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #6B7480">06</span><span style="font-size: 16px; font-weight: 600">유지보수 · 리그레션</span><span style="font-size: 14px; color: #5B6470">변경마다 반복 테스트</span></li>
+</ol>
+<div style="display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 3 1 520px; min-width: 0; overflow-x: auto">
+<table class="t" style="width: 100%; font-size: 15px">
+<thead>
+<tr>
+<th scope="col" style="width: 36%; text-align: left; padding: 14px 20px; font-size: 14px; font-weight: 600; color: #4A525C; border-bottom: 1px solid #E3E6EA">ES 성적서 규격</th>
+<th scope="col" style="width: 64%; text-align: left; padding: 14px 20px; font-size: 14px; font-weight: 600; color: #4A525C; border-bottom: 1px solid #E3E6EA">항목</th>
+</tr>
+</thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; padding: 12px 20px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 14px; border-bottom: 1px solid #E3E6EA">ES95486-12</th><td style="padding: 12px 20px; color: #4A525C; border-bottom: 1px solid #E3E6EA">진단통신 단품평가</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 12px 20px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 14px; border-bottom: 1px solid #E3E6EA">ES95480-13</th><td style="padding: 12px 20px; color: #4A525C; border-bottom: 1px solid #E3E6EA">CAN NM / PN</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 12px 20px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 14px; border-bottom: 1px solid #E3E6EA">ES95489-04</th><td style="padding: 12px 20px; color: #4A525C; border-bottom: 1px solid #E3E6EA">HSM</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 12px 20px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 14px; border-bottom: 1px solid #E3E6EA">ES95489-21</th><td style="padding: 12px 20px; color: #4A525C; border-bottom: 1px solid #E3E6EA">제어기 일반</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 12px 20px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 14px; border-bottom: 1px solid #E3E6EA">ES95489-52</th><td style="padding: 12px 20px; color: #4A525C; border-bottom: 1px solid #E3E6EA">리프로그램</td></tr>
+<tr><th scope="row" style="text-align: left; padding: 12px 20px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 14px; border-bottom: 1px solid #E3E6EA">ES98765-01</th><td style="padding: 12px 20px; color: #4A525C; border-bottom: 1px solid #E3E6EA">무선 업데이트</td></tr>
+</tbody>
+</table>
+</div>
+<div style="flex: 2 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="background: #F4F5F7; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 17px; font-weight: 700">코드 정적 분석</h3>
+<p style="margin: 0; font-size: 15px; color: #4A525C">CodeSonar · Coverity 기반 정적 검증 성적서 작성</p>
+</div>
+<div style="background: #F4F5F7; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 17px; font-weight: 700">CAN DB 테스트 패널</h3>
+<p style="margin: 0; font-size: 15px; color: #4A525C">CAN DB Spec 기반 스크립트와 시각화 패널로 검증 준비 시간을 줄입니다.</p>
+</div>
+<div style="background: #F4F5F7; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 17px; font-weight: 700">현장 연계 분석</h3>
+<p style="margin: 0; font-size: 15px; color: #4A525C">로그 추출·분석, 고객사 SW 개발자와 협업해 이슈를 해결합니다.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
 
-    <div class="rnd-item" id="avn">
-      <div>
-        <h2>Automotive AVN / RSE</h2>
-        <p>AVN은 자동차 고객사의 PIO, DIO 양산 제품으로서 Navigation 제품과 D-Audio, TMU등 자동차 고객사의 OEM 제품군을 개발하였습니다.</p>
-        <p>정보(Information)와 오락(Entertainment)을 동시에 만족시키는 다양한 형태의 인포테인먼트(Infotainment) 시스템을 제공하고 내비게이션이나 계기판, 트립 컴퓨터와 AV시스템, 모바일기기 및 외부 스마트 기기와의 연결까지 통합적인 멀티미디어 시스템을 제공합니다.</p>
-        <p>RSE(Rear Seat Entertainment)는 차량의 후속 엔터테인먼트 모니터로 스마트폰으로 시작된 스마트 혁명이 스마트 TV를 지나 스마트카로 시장과 영역을 넓혀 가고 있습니다.</p>
-        <p>대화면의 RSE 후석 모니터를 통해서 스마트기기의 화면을 그대도 보여줄 수 있는 Connectivity와 RSE 모니터 자체에서 Movie, Music등 스마트 기기의 풍부한 멀티미디어 기능을 수행할 수 있으며, 운전자의 안전 운전을 위해서 독립적인 RSE용 무선 헤드셋과 리모콘(Remote control)도 기능도 지원합니다.</p>
-      </div>
-      <div class="pics"><img src="images/r5.webp" alt="" width="215" height="112"><img src="images/r6.webp" alt="" width="297" height="105"><img src="images/r7.webp" alt="" width="149" height="56"><img src="images/r8.webp" alt="" width="238" height="135"><img src="images/r9.webp" alt="" width="218" height="135"></div>
-    </div>
+<section style="background: #1A222C; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 8vw, 104px) 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.1em; color: #F0646A">04 · NEW R&amp;D</p>
+<h2 style="margin: 0; font-size: clamp(26px, 3vw, 36px); line-height: 1.3; font-weight: 700">신규 연구개발 과제</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<article style="border: 1px solid #33404F; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span style="align-self: flex-start; font-size: 13px; font-weight: 600; color: #121C28; background: #E8ECF1; border-radius: 4px; padding: 3px 10px">시제품</span>
+<h3 style="margin: 0; font-size: 19px; font-weight: 700">3D ToF LiDAR</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #B7C0CB">SPAD 센서 기반 dToF 라이다의 처리 SW. 원시 데이터를 거리·포인트클라우드로 실시간 변환하고 A/B 이중화 업데이트를 지원합니다.</p>
+</article>
+<article style="border: 1px solid #33404F; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span style="align-self: flex-start; font-size: 13px; font-weight: 600; color: #121C28; background: #E8ECF1; border-radius: 4px; padding: 3px 10px">과제 수행</span>
+<h3 style="margin: 0; font-size: 19px; font-weight: 700">SDV 차측 유닛 제어</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #B7C0CB">소프트웨어 정의 차량(SDV) 과제에서 플랫폼 MCU SW와 공조 ECU 기능을 구현합니다.</p>
+</article>
+<article style="border: 1px solid #33404F; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span style="align-self: flex-start; font-size: 13px; font-weight: 600; color: #121C28; background: #E8ECF1; border-radius: 4px; padding: 3px 10px">과제 수행</span>
+<h3 style="margin: 0; font-size: 19px; font-weight: 700">유선 하부충전 제어기</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #B7C0CB">차량 하부 자동충전 로봇의 충전구 센싱, 3방향 모터 제어, 개폐 제어, 외부 통신을 담당합니다.</p>
+</article>
+<article style="border: 1px solid #33404F; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span style="align-self: flex-start; font-size: 13px; font-weight: 600; color: #121C28; background: #E8ECF1; border-radius: 4px; padding: 3px 10px">시제품</span>
+<h3 style="margin: 0; font-size: 19px; font-weight: 700">High Power ESC</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #B7C0CB">GaN 전력소자 기반 12S/24S 모터 제어기. FOC 정밀 제어와 센서리스 구동으로 산업용 드론에 적용합니다.</p>
+</article>
+</div>
+</div>
+</section>
 
-    <div class="rnd-item" id="iot">
-      <div>
-        <h2>IoT, Telematics Solution</h2>
-        <p>고정밀 GPS 모듈을 내장한 도로공사용 위치 표시기로 도로의 공사, 작업 현황, 위험 정보등을 LTE를 통해 실시간 운전자에게 전송하여 공사중인 도로상에서도 안전한 운전을 유도해주는 스마트 제품입니다.</p>
-      </div>
-      <div class="pics"><img src="images/r10.webp" alt="" width="62" height="238"><img src="images/r11.webp" alt="" width="129" height="231"><img src="images/r12.webp" alt="" width="133" height="125"></div>
-    </div>
+<section style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-size: clamp(22px, 2.4vw, 28px); font-weight: 700">기술 협력과 개발 의뢰를 기다립니다</h2>
+<p style="margin: 0; font-size: 16px; color: #4A525C">과제 범위를 알려 주시면 검토 후 연락드리겠습니다.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="mailto:kskim@dureenex.co.kr" style="display: inline-flex; align-items: center; height: 52px; padding: 0 28px; background: #121C28; color: #FFFFFF; border-radius: 6px; text-decoration: none; font-size: 16px; font-weight: 600">기술 협력 문의</a>
+<a href="index.html" style="display: inline-flex; align-items: center; height: 52px; padding: 0 28px; border: 1px solid #C9CFD6; color: #161B22; border-radius: 6px; text-decoration: none; font-size: 16px; font-weight: 600">메인으로</a>
+</div>
+</div>
+</section>
 
-    <div class="rnd-item" id="ai">
-      <div>
-        <h2>AI Solution</h2>
-        <p>인공지능 AI 기술을 이용한 산업용 소재 분별기로서 초소형 소재들의 이미지를 고성능 근접 현미경으로 빠르게 촬영하고 학습하여, 신뢰성 높은 소재들을 인공지능을 이용해 분별해 내는 기기입니다.</p>
-      </div>
-      <div class="pics"><img src="images/r13.webp" alt="" width="283" height="161"></div>
-    </div>
-
-    <a class="back more" href="index.html">메인으로 돌아가기</a>
-    <div style="height:64px"></div>
-  </div>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div>(주) 두리넥스 / 경기도 성남시 분당구 황새울로 200번길 오너스타워 802호<br><a href="mailto:kskim@dureenex.co.kr">kskim@dureenex.co.kr</a> · 070.7777.5563 / 010.7204.6285</div>
-    <div>Copyright © 2021 DureeNeX. All rights reserved.</div>
-  </div>
+<footer style="background: #121C28; color: #A9B3BF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px 48px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<img src="images/logo-white.webp" alt="DureeNeX" style="height: 22px; width: auto; display: block; align-self: flex-start">
+<p style="margin: 0; font-size: 14px; line-height: 1.8">㈜두리넥스 · 대표이사 김경수 · 사업자등록번호 [확인필요]<br>경기도 용인시 기흥구 기흥로 58-1 기흥 ICT 밸리 A-1504<br>T. 010-7204-6285 / 070-7777-5563 · kskim@dureenex.co.kr</p>
+</div>
+<p style="margin: 0; align-self: flex-end; font-size: 13px; color: #8A95A3">© 2026 DureeNeX Co., Ltd. All rights reserved.</p>
+</div>
 </footer>
+
+</div>
 </body>
 </html>
