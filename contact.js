@@ -1,7 +1,7 @@
 // mailto 링크를 누르면 메일 앱이 없는 PC에서도 보낼 수 있도록 선택 창을 띄운다.
 (function () {
   var css = '' +
-    '#mailDialog{font-family:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;border:0;padding:0;border-radius:12px;width:min(420px,92vw);box-shadow:0 20px 60px rgba(0,0,0,.4)}' +
+    '#mailDialog{font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;border:0;padding:0;border-radius:12px;width:min(420px,92vw);box-shadow:0 20px 60px rgba(0,0,0,.4)}' +
     '#mailDialog::backdrop{background:rgba(10,14,20,.6)}' +
     '#mailDialog .md-head{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid #E3E7EC}' +
     '#mailDialog h3{margin:0;font-size:17px;color:#1A222C}' +
