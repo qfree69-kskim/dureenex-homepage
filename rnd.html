@@ -40,12 +40,6 @@ button.rd-card:hover,button.rd-card:focus-visible{background:rgba(196,30,37,.2);
 .rd-h{margin:0;font-size:19px;font-weight:700;display:block}
 .rd-p{margin:0;font-size:15px;line-height:1.7;color:#B7C0CB;display:block}
 .rd-more{margin-top:auto;font-size:14px;font-weight:600;color:#F0646A}
-#projDialog{font-family:'Pretendard Variable',Pretendard,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;max-height:92vh;overflow:auto;border:0;padding:0;max-width:min(1200px,94vw);width:94vw;background:#FFFFFF;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.4)}
-#projDialog::backdrop{background:rgba(10,14,20,.75)}
-#projDialog .pd-head{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #E3E7EC}
-#projDialog .pd-head h3{margin:0;font-size:17px;color:#1A222C}
-#projDialog .pd-close{font:inherit;font-size:22px;line-height:1;border:0;background:transparent;cursor:pointer;color:#4A525C;padding:4px 10px}
-#projDialog img{display:block;width:100%;height:auto}
 </style>
 </head>
 <body>
@@ -224,19 +218,19 @@ button.rd-card:hover,button.rd-card:focus-visible{background:rgba(196,30,37,.2);
 <h2 style="margin: 0; font-size: clamp(26px, 3vw, 36px); line-height: 1.3; font-weight: 700">신규 연구개발 과제</h2>
 </div>
 <div class="rd-grid">
-<button type="button" class="rd-card proj-detail" data-img="images/rnd/lidar.webp" data-title="3D ToF LiDAR">
+<button type="button" class="rd-card proj-detail" data-product="lidar">
 <span class="rd-badge">시제품</span>
 <span class="rd-h">3D ToF LiDAR</span>
 <span class="rd-p">SPAD 센서 기반 dToF 라이다의 처리 SW. 원시 데이터를 거리·포인트클라우드로 실시간 변환하고 A/B 이중화 업데이트를 지원합니다.</span>
 <span class="rd-more">상세 보기 ↗</span>
 </button>
-<button type="button" class="rd-card proj-detail" data-img="images/rnd/camera.webp" data-title="High-end Camera Module">
+<button type="button" class="rd-card proj-detail" data-product="camera">
 <span class="rd-badge">방산 적용</span>
 <span class="rd-h">High-end Camera Module</span>
 <span class="rd-p">8MP(4K) Sony IMX415 센서와 Novatek SoC를 42×42mm 보드 하나에 통합한 IP 카메라 모듈. 방산 헬기에 적용되었고 국가정보원 보안인증을 받았습니다.</span>
 <span class="rd-more">상세 보기 ↗</span>
 </button>
-<button type="button" class="rd-card proj-detail" data-img="images/rnd/report.webp" data-title="성적서 자동 생성 SW">
+<button type="button" class="rd-card proj-detail" data-product="report">
 <span class="rd-badge">적용</span>
 <span class="rd-h">성적서 자동 생성 SW</span>
 <span class="rd-p">EMC·신뢰성 시험 장비의 출력 데이터를 모아 고객사 Word 양식 그대로 성적서를 만들고, 기준 대비 Pass/Fail을 자동 판정합니다.</span>
@@ -287,16 +281,7 @@ button.rd-card:hover,button.rd-card:focus-visible{background:rgba(196,30,37,.2);
 </footer>
 
 </div>
-<dialog id="projDialog" aria-labelledby="pdTitle">
-<div class="pd-head"><h3 id="pdTitle"></h3><button type="button" class="pd-close" aria-label="닫기">×</button></div>
-<img id="pdImg" alt="">
-</dialog>
-<script>
-(function(){var d=document.getElementById('projDialog'),img=document.getElementById('pdImg'),t=document.getElementById('pdTitle');
-document.querySelectorAll('.proj-detail').forEach(function(b){b.addEventListener('click',function(){img.src=b.dataset.img;img.alt=b.dataset.title+' 회사소개서 페이지';t.textContent=b.dataset.title;d.showModal();});});
-d.querySelector('.pd-close').addEventListener('click',function(){d.close();});
-d.addEventListener('click',function(e){if(e.target===d)d.close();});})();
-</script>
+<script src="products.js"></script>
 <script src="contact.js"></script>
 </body>
 </html>

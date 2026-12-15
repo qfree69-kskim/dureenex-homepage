@@ -38,12 +38,6 @@ a{color:#273747}a:hover{color:#121C28}
 button.proj-detail{color:#FFFFFF;border-color:#C41E25;background:rgba(196,30,37,.12);cursor:pointer;font-weight:600}
 button.proj-detail:hover,button.proj-detail:focus-visible{background:#C41E25;outline:none}
 .proj-hint{margin:0;font-size:13px;color:#8A96A3}
-#projDialog{font-family:'Pretendard Variable',Pretendard,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;max-height:92vh;overflow:auto;border:0;padding:0;max-width:min(1200px,94vw);width:94vw;background:#FFFFFF;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.4)}
-#projDialog::backdrop{background:rgba(10,14,20,.75)}
-#projDialog .pd-head{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #E3E7EC}
-#projDialog .pd-head h3{margin:0;font-size:17px;color:#1A222C}
-#projDialog .pd-close{font:inherit;font-size:22px;line-height:1;border:0;background:transparent;cursor:pointer;color:#4A525C;padding:4px 10px}
-#projDialog img{display:block;width:100%;height:auto}
 </style>
 </head>
 <body>
@@ -180,16 +174,16 @@ button.proj-detail:hover,button.proj-detail:focus-visible{background:#C41E25;out
 <div class="proj">
 <p class="proj-title">2026 진행 과제</p>
 <div class="proj-row">
-<button type="button" class="proj-pill proj-detail" data-img="images/rnd/lidar.webp" data-title="3D ToF LiDAR">3D ToF LiDAR <span aria-hidden="true">↗</span></button>
-<button type="button" class="proj-pill proj-detail" data-img="images/rnd/camera.webp" data-title="High-end Camera Module">High-end Camera Module <span aria-hidden="true">↗</span></button>
-<button type="button" class="proj-pill proj-detail" data-img="images/rnd/report.webp" data-title="성적서 자동 생성 SW">성적서 자동 생성 SW <span aria-hidden="true">↗</span></button>
+<button type="button" class="proj-pill proj-detail" data-product="lidar">3D ToF LiDAR <span aria-hidden="true">↗</span></button>
+<button type="button" class="proj-pill proj-detail" data-product="camera">High-end Camera Module <span aria-hidden="true">↗</span></button>
+<button type="button" class="proj-pill proj-detail" data-product="report">성적서 자동 생성 SW <span aria-hidden="true">↗</span></button>
 </div>
 <div class="proj-row">
 <span class="proj-pill">SDV 과제 · 차측 유닛 제어</span>
 <span class="proj-pill">유선 하부충전 제어기</span>
 <span class="proj-pill">High Power ESC</span>
 </div>
-<p class="proj-hint">↗ 표시 항목을 누르면 회사소개서 상세 페이지를 볼 수 있습니다.</p>
+<p class="proj-hint">↗ 표시 항목을 누르면 요약 · 사양 · 블록도를 볼 수 있습니다.</p>
 </div>
 </div>
 </section><section id="business" style="background: #FFFFFF">
@@ -422,16 +416,7 @@ button.proj-detail:hover,button.proj-detail:focus-visible{background:#C41E25;out
 </footer>
 
 </div>
-<dialog id="projDialog" aria-labelledby="pdTitle">
-<div class="pd-head"><h3 id="pdTitle"></h3><button type="button" class="pd-close" aria-label="닫기">×</button></div>
-<img id="pdImg" alt="">
-</dialog>
-<script>
-(function(){var d=document.getElementById('projDialog'),img=document.getElementById('pdImg'),t=document.getElementById('pdTitle');
-document.querySelectorAll('.proj-detail').forEach(function(b){b.addEventListener('click',function(){img.src=b.dataset.img;img.alt=b.dataset.title+' 회사소개서 페이지';t.textContent=b.dataset.title;d.showModal();});});
-d.querySelector('.pd-close').addEventListener('click',function(){d.close();});
-d.addEventListener('click',function(e){if(e.target===d)d.close();});})();
-</script>
+<script src="products.js"></script>
 <script src="contact.js"></script>
 </body>
 </html>
